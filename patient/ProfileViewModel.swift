@@ -19,6 +19,7 @@ struct ProfileEditView: View {
     @Environment(ProfileViewModel.self) private var viewModel
 
     var body: some View {
+        @Bindable var viewModel = viewModel
         Form {
             TextField("Namn", text: $viewModel.name)
             TextField("E-post", text: $viewModel.email)
